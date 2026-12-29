@@ -1,0 +1,5 @@
+namespace bdtest.c
+
+test "label wraps the a description" {
+    assert label(3) == "[c] #3 c"
+}

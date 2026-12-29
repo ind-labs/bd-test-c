@@ -1,0 +1,12 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "bdtest.a"
+      url: "https://github.com/ind-labs/bd-test-a.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "f1d69423d4e4e23229543bd394490f1f5b620254"
+      hash: "blake3:a2ff5b713a7ccac14bbacd43e6b2c7ea29ecc0eeadbda42cd9a218309c1fd877"
+    }
+  ]
+}
