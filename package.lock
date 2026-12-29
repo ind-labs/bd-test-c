@@ -3,10 +3,10 @@ Lock {
     LockedDep {
       name: "bdtest.a"
       url: "https://github.com/ind-labs/bd-test-a.git"
-      version: "0.1.1"
-      ref: "refs/tags/v0.1.1"
-      commit: "6c918c4057464557d01a0794eaab750f97823f31"
-      hash: "blake3:a519e8323065ead2bcd6c0e567b4e8fd7ec1360843585725b5896de4d16d9dd7"
+      version: "0.2.1"
+      ref: "refs/tags/v0.2.1"
+      commit: "63543d6598d78362475f59c0ea37840b4c70d42f"
+      hash: "blake3:c12afec6dded8a7c5e9736ec6da42ea616773b1271d78544bd63c85fa543e3b8"
     }
   ]
 }
