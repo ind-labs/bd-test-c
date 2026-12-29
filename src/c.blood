@@ -2,5 +2,5 @@ namespace bdtest.c
 
 /// "[c] #<id> c": labels an item built through bdtest.a's interface.
 pub fn label(id: u64) -> str {
-    "[c] ${bdtest.a.describe(bdtest.a.make(id, "c"))}"
+    "[c] ${bdtest.a.describe(bdtest.a.make(id, "c", "c"))}"
 }
