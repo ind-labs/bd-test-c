@@ -9,7 +9,7 @@
     "allow_private_addresses": true
   },
   "dependencies": {
-    "bdtest.a": "0.2.2"
+    "bdtest.a": "1.0.0"
   },
   "auto_merge": {
     "enabled": true,
